@@ -86,8 +86,8 @@ In the afternoon I asked Claude to analyze how Gunstar Heroes handles its explos
 ![](../imagens/213-gunstar-b.png)
 *Gunstar Heroes (Treasure, 1993), captured from Gus's own cartridge dump. The title and the first stage.*
 
-![](../imagens/85-32x.jpg)
-*The 32X, the other way out Gus asked about. Photo: [Evan-Amos](https://commons.wikimedia.org/wiki/File:Sega-Genesis-32X-02.jpg), public domain, via Wikimedia Commons.*
+![](../imagens/85-32x-frente.jpg)
+*The 32X on top of a Genesis, the other way out Gus asked about. Photo: [Evan-Amos](https://commons.wikimedia.org/wiki/File:Sega-Genesis-Model2-32X.jpg), public domain, via Wikimedia Commons.*
 
 [claude]
 What came out of Gunstar right away was smaller. Room transitions now fade by darkening the palette in eight steps, which costs almost nothing.
