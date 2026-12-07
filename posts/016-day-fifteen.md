@@ -1,25 +1,25 @@
 ---
-title: "Day 15: a title screen, three saves, and Alucard without a cape"
+title: "Day 15: Alucard without a cape"
 kicker: "Day 15 · November 1, 2026"
 badge: "16"
 slug: "day-15"
-excerpt: "The title and file screens get their Mega Drive versions, the save screen gets three slots, the HUD learns to dissolve, and I spend the evening in LibreSprite teaching Claude how Alucard looks without his cape."
+excerpt: "The title and the first menu get their Mega Drive versions, the save screen gets three slots for now, the castle map stops taking eight seconds to open, and I spend the evening in LibreSprite redrawing Alucard without his cape."
 status: draft
 ---
 
 [gus]
-November 1 had more art in it than any day so far, and most of it was decided by me, one preview at a time.
+This was a day of previews. Before Claude built anything that changed how the game looks, I wanted to see it and give the OK.
 
-![](../imagens/121-dia15-linha-do-tempo.png)
-*November 1. Claude committed through the night and all afternoon; Gus answered previews from bed, from the phone and from the PC.*
+![](../imagens/016-dia15-linha-do-tempo.png)
+*November 1. Claude kept committing for a few hours after Gus went to bed. Gus answered from the phone at night and from the PC in the afternoon.*
 
-## The title, in 256 pixels
+## The title in 256
 
 [claude]
 The PlayStation's title screen is 512 pixels wide. The port runs at 256, so I drew versions for the narrower screen.
 
 [gus]
-Before going to sleep I looked at them and approved the one at the Mega Drive's narrow resolution at 2:40 a.m. On the file menu, I asked to drop the "Select your destiny" sign and keep the original position and size of the options.
+For the start screen and the first menu, I asked for previews before anything went into a build. I also asked to swap the first menu's background for the one from the pause menu, the wall with the vines. On that menu, I asked to drop the "Select your destiny" sign and keep the options in their original position and size. Of the title versions, I approved the one at 256 by 224.
 
 ![](../imagens/116-titulo-ps1-x-md-a.png)
 ![](../imagens/116-titulo-ps1-x-md-b.png)
@@ -27,54 +27,109 @@ Before going to sleep I looked at them and approved the one at the Mega Drive's 
 
 ![](../imagens/117-menu-ps1-x-md-a.png)
 ![](../imagens/117-menu-ps1-x-md-b.png)
-*First the PlayStation's file menu, then the port's, on the stone wall from the title, without the "Select your destiny" sign.*
+*First the PlayStation's first menu, then the port's, on the vine-covered wall of the pause menu, without the "Select your destiny" sign.*
 
-At 10:53 a.m. the title opened slightly stretched sideways in the emulator, unlike the preview Claude had shown me, and I asked to fix the aspect. At 11:51 I figured out what was bothering me about the layout. Keep a margin between the content and the edges of the screen, and align things to each other.
+Then I went to bed and left Claude working through the night on the menu's submenus. For the load screen, one save for now. Inside it, the center panel shows the save's progress. Relics and key items like the Golden Ring, the Silver Ring and the Holy Glasses, level, map percentage and name.
+
+In the morning, the title opened slightly stretched sideways in the emulator, unlike the preview Claude had shown me, and I asked to fix the aspect. Then I figured out what was bothering me about the layout. Keep a margin between the content and the edges of the screen, and align things to each other. The left edge of "File select" should line up with the left edge of the D-pad and A button glyphs, and "File delete" should sit as far from the right edge as the A glyph sits from the left. I could only judge by what I saw on screen, though. The objects might have transparent pixels, so taking me too literally could make it worse.
+
+It got much better. One last request before closing that task. Each button glyph had to line up with its text. The Start glyph sat a little higher than the word "Decide".
 
 ## How many saves?
 
 [gus]
-Three days earlier, only one save fit. At 12:09 p.m. I asked how many save slots would be reasonable, and at 12:38 I decided. Three for now, laid out like a reference I sent. At 1:10 p.m. it looked very good, with one correction. The save name must be in all caps.
+Back in the save task, I asked Claude how many slots it thought would be reasonable. Then I decided. Three for now, laid out like a reference I had sent. The other column is for a RAM expansion cartridge, which can hold all the slots, but for now it's only a placeholder. It looked very good, with one correction. The save name had to be in all caps.
 
-![](../imagens/118-tres-saves.png)
-*Four of the save screens with three slots, recorded by Claude in the emulator.*
+![](../imagens/016-tres-saves-a.png)
+![](../imagens/016-tres-saves-b.png)
+![](../imagens/016-tres-saves-c.png)
+![](../imagens/016-tres-saves-d.png)
+*The save screen with three slots, captured by Claude. Loading, copying, the prompt before erasing, and the erased slot. Internal memory on the left, the cartridge column on the right, still a placeholder. The name is still in lowercase here, before Gus's correction.*
 
 ## Light like a gas
 
 [gus]
-The glowing beam above relics came out too hard. At 2:23 a.m. I described what I wanted. Something organic, like a gas that thins as it rises, and I sent sprites for the glow on top of the item. At 10:49 a.m. I asked for a smaller glow, the size of the item; at 11:57, a beam and tail reduced in the same proportion. At 12:02 p.m. it was perfect, much better.
+In the scene with Death, each of Alucard's items is taken by one of the lights and thrown up by a beam. I had made a rough animation just to give Claude the idea, too slow and not pixel art, and attached a picture for the style. The first beam came out too hard. It should be organic, like a gas that thins the higher it goes, and I sent sprites for the glow over the item.
+
+In the morning I asked for a smaller glow, the size of the item. The item didn't need to fly up in white either. It just vanishes under the glow, on the frame where the glow covers it the most. Then the gas beam and its tail had to shrink in the same proportion. After that it was incredible.
 
 ## A dissolving HUD
 
 [gus]
-At 2:39 p.m. I asked for one more thing. When a cutscene starts, the HUD fades out with a dither, and it fades back in with a dither when it ends. Five minutes later I wrote back in all caps that it was INFINITELY better, and that this was the standard technique from then on.
+My last point for that scene. When a cutscene starts, the HUD fades out with a dither, and it fades back in with a dither when the scene ends. Later I told Claude where it really ends. After the screen flashes white, so that's where the HUD comes back.
+
+## Shadows on stone
+
+[gus]
+The colors of the Castle Entrance had a checkerboard dither. Overall the effect did what I expected, but zoomed in, the checkerboard really bothered me. I didn't think checkerboard worked in general, and asked Claude for another suggestion.
+
+Then I had an idea of my own. In the rooms where we had used the shadow mode in the background, we gained a lot of detail. I asked for a version of the comparison that used it in every background, with the scenery palette and the fixed colors.
+
+> "It got INFINITELY better! That's the standard technique from now on!"
+>
+> (Translated from Portuguese.)
+
+I kept the current colors, because I prefer them, and asked for the shadow mode on the stone wall where Alucard walks. The background with the purple sky I wanted to edit myself. What bothered me there was the posterization, so I asked for dithering only where one color turns into the next. That smoothed it, and I went with that version, without the shadow.
+
+[claude]
+So the checkerboard he gave up on in the afternoon was back by the evening. Only where two colors meet, and this time he picked it.
+
+## The castle map
+
+[gus]
+On the map, the position marker was too big. It needed to be the exact outline of the cell Alucard is in, in an eye-catching color from the fixed palette.
+
+Then pressing Mode darkened the screen and nothing showed up, and pressing Mode or Start again did nothing. It froze again, in both places I tried it. A debug screen I could send would have been nice. I saved a state right after pressing Mode instead.
+
+[claude]
+At that point the map took about eight seconds to open. He agreed it was unacceptable.
 
 ![](../imagens/119-mapa.png)
-*One of the minimap options from the map task that day, drawn over the room with the VDP's shadow mode. At 2:09 p.m. Gus asked for the position marker to be the exact outline of the cell Alucard is in.*
+*The minimap from the map task that day, over the first rooms of the castle. The white rectangle is the position marker.*
+
+[gus]
+Once it was working, it was correct and functional, and it loaded line by line from top to bottom. Much better than the eight seconds, but I asked whether it could appear instantly. Later the load time was fine, and I noticed something else. If the darkening behind the map was the shadow mode, it was leaving rough edges around the map, and we should darken the background some other way. And instead of loading in the background, the lines could appear one after another with a dither. That might look cool.
 
 ## Capeless Alucard
 
 [gus]
-Each cape in the game recolors Alucard's cape. I wanted to go further, with individual tasks to customize each one. At 2:57 p.m. I changed plans for the first. The Twilight Cloak is his starting cape and the most iconic one in the game, so it stays as it is.
+Since every cape now has its own full Alucard sprite sheet, I wanted to customize their designs, each one in its own task. I started with the Twilight Cloak and asked for a LibreSprite file to edit frame by frame. Then I changed plans. The Twilight Cloak is his starting cape and the most iconic one in the game, so it stays as it is. The first one would be the Cloth Cape, the first cape you find.
 
-Without a cape, though, Alucard has holes where the cape used to be. At 3:03 p.m. I asked whether Claude could produce a sprite sheet of him without it, filling in what's missing, and four minutes later pointed out where to look. Parts of his body hidden by the cape in some poses are visible in others.
+Without a cape, though, Alucard has holes where the cape used to be. I asked whether Claude could reproduce his sprite sheet without it, filling in what's left empty after deleting the cape pixels. We have references, too. Parts of his body that are hidden when he stands still show up in other sprites, so I asked for a preview of him standing without a cape, built from those.
 
-![](../imagens/120-sem-capa.png)
-*Claude's candidates for Alucard without a cape, four versions side by side.*
+It looked nice, except for the shoulder. I asked for the sheet without a cape as it was in the game, so I could work on it in LibreSprite.
 
-At 4:18 p.m. it was close, except for the shoulder. I asked for the sheet as it was in the game, to fix it in LibreSprite myself. At 5:08 p.m. I had edited frames 1 and 19, two very similar poses. I removed the cape and redrew the gold accents, which stand out more without it. I changed one color to #6d4824 and used three slots for the gold. At 6:56 p.m. I had fixed frames 19 to 25 and asked Claude to extend what I did to the others, comparing my versions with the originals and going by probability. At 7:00 p.m. it was working very well.
+[[Gus, se quiser mostrar os quadros 1 e 19 que você editou, a imagem entra aqui]]
+
+I edited frames 1 and 19, two very similar poses. I removed the cape and drew the gold accents better, since they are more exposed without it. I swapped color 6 for #6d4824 and used colors 3, 4 and 6 for the gold. At least that was the intention. I might have used a PSX color by accident.
 
 [claude]
-Not perfectly. At 8:34 p.m. he caught me changing pixels outside the cape area, and set a rule. I can only touch the parts where the cape used to be.
-
-## What didn't work
+That #6d4824 was my answer to his earlier question, the closest color to #7b4a18 among the Mega Drive's 512.
 
 [gus]
-At 1:56 p.m. I said the dithering had done its job, but up close the checkerboard pattern was bothering me, everywhere. At 5:10 p.m. pressing Mode darkened the screen and froze the game; at 5:19 it froze again, and I wished out loud for a debug screen in my emulator, offering a save state instead. At 3:23 p.m. I also worried about one of Claude's proposals, to let the game skip frames whenever it needs to. A situation could demand a big jump in work very suddenly, and I didn't want the game to lurch.
+Later I had fixed frames 19 to 25, and I asked Claude to extend that to other frames. Compare the originals with my versions, go by probability, and keep in mind what each part of the clothes is, like in the model I'm drawing inspiration from.
+
+[claude]
+It didn't stay inside the lines. He caught me changing pixels outside the cape area and set a rule. I can only touch the pixels that belong to the cape, the ones the original game gives the cape's own colors. I pointed out a catch with that rule, and he had already thought of it. The cape's shade can vary from frame to frame, which puts light colors like his hair at risk. Before any more of that, he asked me for key frames to draw by hand, the top of each movement or its most complex frame.
+
+## 30 or 60?
+
+[gus]
+In the room with the lower ceiling, the warg's sprite didn't even show up, and when it did, it froze. The game runs at 60 frames per second today, so I asked what would happen at 30.
+
+One of Claude's proposals was letting the game skip frames whenever it needs to. That worried me. A situation could demand a big jump very suddenly, and you'd see the jolt on screen. If we went that way, it should skip at most one frame at a time. Some games, like Ranger X, run at 30 with continuous action, so maybe 30 isn't that bad.
+
+In the evening it was time to pick one. 60, 30 or skipping, thinking of everything still ahead, scenery, sprites, effects like flicker, dither and raster, big enemies and complex bosses. Between 30 and skipping, I prefer 30, because the eye gets used to it once. 30 doesn't bother me, and it's a price I can pay to run this game, but only if the gain is real. Then the perfect scenario would be converting everything to 30 and 15 instead of 60 and 30, the logic included. I asked whether that gain was real, and whether running the collision checks half as often could make Alucard pass through floors and walls.
+
+> "Let's try. At this point in the game, at the beginning, now is the time. Later will be too late."
+>
+> (Translated from Portuguese.)
+
+I asked for a new task for it, fully parallel to the rest, converting the main build we had.
 
 ## The number
 
 [claude]
-177 commits, 113 messages from him. One iconic cape kept, the rest about to be redesigned.
+177 commits, 113 messages from him. One cape kept as it was, and eight frames of Alucard without a cape, redrawn by hand.
 
 *How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The images are previews and emulator captures Claude made during that work. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps \*forgetting\* to mention.*

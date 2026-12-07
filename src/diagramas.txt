@@ -95,3 +95,13 @@
 92-dois-computadores.png
 113-dia14-linha-do-tempo.png
 114-doze-cores.png
+007-dia6-linha-do-tempo.png
+015-dia14-linha-do-tempo.png
+016-dia15-linha-do-tempo.png
+018-dia17-linha-do-tempo.png
+018-inimigo-no-fundo.png
+018-pernas.png
+021-dia20-linha-do-tempo.png
+029-bencaos.png
+029-dia28-linha-do-tempo.png
+029-regra-invisivel.png

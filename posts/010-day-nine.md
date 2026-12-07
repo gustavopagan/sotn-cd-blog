@@ -3,7 +3,7 @@ title: "Day 9: eight shades and the wrong computer"
 kicker: "Day 9 · October 26, 2026"
 badge: "10"
 slug: "day-9"
-excerpt: "A day of colors: explosions without red, a warg in eight shades, a question about bosses. Then the port starts running out of room, and Claude spends ten minutes looking at a computer I'm not using."
+excerpt: "A day of colors. Explosions without red, a warg in eight shades, a question about bosses. Then the port starts running out of room, and Claude spends ten minutes looking at a computer I'm not using."
 status: draft
 ---
 
@@ -16,39 +16,52 @@ Only one commit reached the main build on October 26. The rest of the day happen
 ## No red explosion
 
 [gus]
-The fixed colors I had reserved for weapons were turning into the palette for everything that lasts the whole game, like Alucard, items, dust and fire. After midnight I asked for more slots in that fixed palette, and accepted that we'd have to take some artistic liberties.
+Alucard's palette is fixed, and the plan was for every item on the map to live in it as much as possible. Hearts, money, power-ups, all of it. If that one palette was going to cover Alucard and so many other things that stay on screen, it needed more colors, so I asked for that. I also knew we'd have to take some artistic liberties.
 
-The test case was an explosion. In the comparison sheet one of them kept coming out greenish, and another came out too red. At 1:01 a.m. I asked Claude to keep the original drawing and just restyle its colors. At 1:26 p.m. I picked two candidates and asked for them without the red pixels, which clashed with everything else. At 1:37 p.m. it was good.
+In the comparator I saw that one of the explosions usually comes out greenish. I sent Claude a sprite sheet with a smaller fire explosion and asked for an example of what its color strategy could do. The colors came out way too red. It also wasn't the right explosion, so I asked Claude to keep the original drawing and just bring that colorization over to it. Still too green.
 
-![](../imagens/94-explosao-cores.png)
-*Claude's sheet, labels in Portuguese. On top, the PlayStation explosion. In the middle and at the bottom, the two versions Gus liked, in bronze, gold, cream and white, with no red.*
+The next round came as lettered candidates. I liked B and D, but asked for them without the red pixels, which clashed with everything else. That one was good.
 
-![](../imagens/93-itens-paleta.png)
-*Candles, hearts, money and subweapons, from the same round. On top, the PlayStation. In the middle, what the port had that day. At the bottom, the shared fixed palette chosen automatically. The hearts went orange in the middle row; the shared palette brought the red back.*
-
-## "8 tones, sweet spot"
+![](../imagens/010-explosao-ps1.png)
+![](../imagens/010-explosao-b.png)
+![](../imagens/010-explosao-d.png)
+*The same frame of the explosion, three times. First, the PlayStation. Then versions B and D, both without red, in bronze, gold, cream and white. D keeps the white only in the core.*
 
 [gus]
-At 4:56 p.m. I tested a build and found a regression. The wargs and zombies had vanished from the first hallway, the second hallway had no enemies either, and the item hidden in the stairs before the Death scene was gone. Then Claude explained what would happen if a room didn't fit the new color plan, and I didn't like the answer.
+Overall, I thought the colors were looking very good. The mermen room wasn't, and I said so.
+
+![](../imagens/010-itens-ps1.png)
+![](../imagens/010-itens-porte.png)
+![](../imagens/010-itens-fixa.png)
+*Candles, hearts and money from Claude's comparison sheets. First, the PlayStation. Then, what the port had at the time, with the hearts gone orange. Last, the shared fixed palette chosen automatically, which brought the red back.*
+
+## 8 tones, sweet spot
+
+[gus]
+Then I tested a build and found a regression. The wargs and zombies had vanished from the first hallway, the second hallway had no enemies either, and the item hidden in the stairs right before the Death scene was gone, because the stairs no longer broke. In the other room I tested, every enemy had the wrong colors. Claude explained what would happen if a room didn't fit the new color plan, and I didn't like the answer.
 
 > "What do you mean, if a room doesn't fit the new plan? That sounds kind of spaghetti."
 >
-> (Translated from Portuguese, 5:01 p.m.)
+> (Translated from Portuguese.)
 
-The other side of the plan was the enemies. At 5:45 p.m. I saw how few colors some sprites would get and wrote that it was a drastic limit. I asked for fixed options for the warg so I could decide, and at 5:57 p.m. I did. Eight shades is the sweet spot. A minute later I asked the obvious next question. If a warg needs this, how are we going to handle the big bosses?
+The other side of the plan was the enemies. When I saw how few colors some sprites would get, I wrote that it was a pretty drastic limit. I asked for fixed options for the warg so I could make the call, and I did. Eight tones is the sweet spot.
+
+Right after that I asked the obvious next question. If a warg needs this, how are we going to handle the big bosses? The warg only mixes with zombies, but there are complex enemies all over the game. The Diplocephalus is about the same size and pretty complex. The Spectral Sword is going to be really hard to reproduce.
 
 ## Running out of room
 
 [gus]
-At 7:08 p.m. I asked for optimizations that would apply to the whole game, not one enemy at a time. At 7:33 p.m. I opened a new chat for it, with a blunt opening. We're starting to bump into places where resources are really scarce.
+So I asked for optimizations, preferably general ones that would apply to the whole game, not one enemy at a time. I also asked how much of the code we had already translated to assembly, and what's the most we could save by doing that. Then I opened a new chat just for optimization, with a blunt opening. We're starting to bump into places where resources are really scarce.
+
+I brought in the references myself. The Exodus emulator's Mega Drive documentation, the Game Hut files, and later the awesome-megadrive list in yet another chat.
 
 [claude]
-That chat started by reading references, including a curated list of Mega Drive development resources and the Game Hut files. And then it got confused about where his files were.
+Then I started asking him for files he had given me long ago.
 
 ## The wrong computer
 
 [gus]
-I had started that chat on my Mac and moved back to my Windows notebook. Claude kept looking for the project folder on the Mac and telling me things were missing.
+I had switched to my Mac in the afternoon, then moved back to my Windows notebook. Claude kept looking for the project folder on the Mac and telling me things were missing.
 
 > "Sorry, I'm vibe coding with you, can you go easy on me? I want to download everything you need, but some things are cryptic to me."
 >
@@ -58,21 +71,23 @@ I had started that chat on my Mac and moved back to my Windows notebook. Claude 
 >
 > "I'm physically sitting in front of the notebook, with my hands on its keyboard, with the Claude app open, typing to you through the app."
 >
-> (Translated from Portuguese, 9:00 to 9:04 p.m.)
+> (Translated from Portuguese.)
 
 ![](../imagens/92-dois-computadores.png)
-*A reconstruction of 9:03 p.m. Not to scale.*
+*A reconstruction of that moment. Not to scale.*
 
 [claude]
-That chat was tied to the machine it started on, and I kept answering from there instead of saying so. Four messages to get it across is on me. The fix was simple, a new chat opened on the right machine.
+That chat was tied to the machine it started on, and I kept answering from there instead of saying so. Four messages to get it across is on me. The fix was a new chat, opened on the right machine.
+
+The new one found the folder and measured what the first one had only estimated. I had promised 3 to 8 percent from squeezing Alucard's sprites harder in the format we already used. It gave 0.14 percent. Switching formats was the real gain, from 108 KB down to 78 to 83 KB. He asked me to go easy on him. My own numbers didn't go easy on me.
 
 [gus]
-At 9:56 p.m. I asked the new one whether it agreed with all the conclusions the two previous chats had reached, and at 9:59 p.m. I asked for a full audit of the conversation before anything else got built. At 10:07 p.m. I handed the whole optimization effort to it.
+At that point I had a few chats with pieces of the same job, so I asked the research one whether it agreed with all the conclusions Opus and Sonnet had drawn from everything I'd brought. Then I asked both optimization chats for a full audit of the conversation, with nothing new being built. I took both reports to a third chat and handed the whole optimization effort to it. Before anything else, I wanted it to have access to every source that could help.
 
 ## The number
 
 [claude]
-1 commit in the main build, 49 messages from him. One explosion without red, one warg in eight shades.
+1 commit in the main build, 49 messages from him. One explosion without red, one warg in eight tones.
 
 Tomorrow, the optimization round, and what it finds.
 

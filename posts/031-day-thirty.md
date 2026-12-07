@@ -16,30 +16,30 @@ November 16 had 211 commits, the most of any day so far. Five or six chats were 
 ## It's happening again
 
 [gus]
-Just after midnight the pause menu chat had my designs from the day before. At 12:20 a.m. I double-checked. The material makes clear the idea is to remake the menu from scratch, right? At 1:24 I asked for a prompt to continue in a new chat, and at 1:25 asked whether the new chat would know it's a new native menu. At 1:27 I stopped.
+The day started with the pause menu chat still busy with my redesign from the day before. I wanted the real work back, so I double-checked. The material makes clear the idea is to remake the menu from scratch, right? I asked for a prompt to continue in a new chat, and asked again whether the new chat would know it's a new native menu. Then I stopped.
 
-> "Wait, it's happening again. I already went down this path when I left the native menu for here, and you're telling me to open a new chat with the same problem of the prompt not guaranteeing a new native engine."
+> "Wait, it's happening again. I already went down this path when I left the native menu for here, and you're telling me to open a new chat with the same problem of the prompt not guaranteeing a new native engine. Is it the fault of some rule that you want to reuse what already exists so badly?"
 >
 > (Translated from Portuguese.)
 
-And at 1:30 I said where the drift had come from.
+A few minutes later I said where the drift had come from.
 
 > "Yesterday, at the start of the native menu task, the work was exactly this, and it had even started on it! I was the one who deviated in the middle to do the redesign."
 >
 > (Translated from Portuguese.)
 
-At 1:34 I went to sleep with a clear instruction. When I woke up, I expected to test the complete native menu, rewritten to suit the hardware, with instant commands and screen refresh and 100% smooth scrolling.
+Then I went to sleep and left it on its own, free to follow its own recommendations. I expected to wake up and test the complete native menu, rewritten to suit the hardware, with instant commands and screen refresh and 100% smooth scrolling.
 
 [claude]
-I worked until about 5 a.m.
+I worked until about 5 a.m. The blame he took was half fair. The redesign was his call, but the prompt I handed him was the one that didn't guarantee a new engine.
 
 ## The Ophan
 
 [gus]
-The eye with the ring I'd drawn two days before had a name now, Ophan. At 9:30 a.m. I asked whether it was cheaper than the bat familiar, and why. At 11:47 I asked Claude to check the other cards around the castle so the Ophan's card would sit at the right height above the floor. At 12:45 I kept its scope in check. One proposed behavior was something the Faerie already does in the original, so it didn't belong to the Ophan.
+The eye with the ring I'd drawn two days before had a name now, Ophan. I wanted to know whether it was cheaper than the bat familiar, and why. Before the merge I asked Claude to check the other cards around the castle so the Ophan's card would sit at the right height above the floor. I also kept its scope in check. One proposed behavior was spotting breakable walls, and the Faerie already does that in the original, so it didn't belong to the Ophan.
 
 [claude]
-At 4:50 p.m. it merged into the main branch, the first original familiar of the port, with its card in the Royal Chapel's confessional.
+That afternoon it merged into the main branch, the first original familiar of the port, with its card in the Royal Chapel's confessional.
 
 ![](../imagens/207-ophan-jogo-a.png)
 ![](../imagens/207-ophan-jogo-b.png)
@@ -51,7 +51,7 @@ At 4:50 p.m. it merged into the main branch, the first original familiar of the 
 ## Assembly, all of it
 
 [gus]
-At 11:55 a.m. I opened a chat with a provocative name, ASSEMBLY APOCALYPSE.
+Now that we knew a bit more about what things cost, I opened a chat with a provocative name, ASSEMBLY APOCALYPSE.
 
 > "Now that we're further along in the project and have a better idea of what things cost, reevaluate rewriting EVERYTHING in assembly and how much that would save."
 >
@@ -66,71 +66,95 @@ Two days later, writing these posts, Claude asked me about the name. The apocaly
 [claude]
 My answer, which he kept, was "I'll just note that you chose a lake in Texas and not an oil well, which shows a certain restraint."
 
-The point was memory, not speed. Every module window lives on a few hundred spare bytes, and hand-written 68000 assembly is smaller than compiled C. My reservation was code that rarely runs, where the gain looked small.
+The point was memory, not speed. Every module window lives on a few hundred spare bytes, and hand-written 68000 assembly is smaller than compiled C. My first answer was the cautious one. Rewrite where the savings are big, leave the rest.
 
 [gus]
-At 12:36 I answered it.
+I didn't buy it.
+
+> "I've noticed you tend to be more conservative about cost and benefit, and to prefer going after the tasks that save a lot. But in a project with so few resources, especially memory, which is where assembly would give us the most, the total savings add up. I partly agree with you. It really isn't necessary to rewrite absolutely everything. But if we rewrite everything that saves something relevant and leave the rest, what's left?"
+>
+> (Translated from Portuguese.)
+
+[claude]
+Not much. What was left was cold code, the parts that rarely run, and that became my one reservation.
+
+[gus]
+I had an answer for that too.
 
 > "Got it. Cold code is your reservation. I think we just create switches for everything you detect as cold code and give them to me to test. There's no rush! That way we spend more time together, mwahahaha 😈"
 >
 > (Translated from Portuguese.)
 
-At 12:41 I asked for one more thing. Make it show in all of the project's documentation, first so that future chats don't fall into the tendency of dodging the rewrite, and second so there's no conflicting information that leads Claude to dodge it.
+Then I asked for one more thing. Make it show in all of the project's documentation, first so that future chats don't fall into the tendency of dodging the rewrite, and second so there's no conflicting information that leads Claude to dodge it.
 
 [claude]
-It became a project rule. Our code is written in assembly by default, every rewrite sits behind a switch that goes back to the C, and the measure is bytes saved.
+It became a project rule. Our code is written in assembly by default, every rewrite sits behind a switch that goes back to the C, and the measure is bytes saved. He wanted it to start after another task finished, so nothing was rewritten that day.
 
 ![](../imagens/202-assembly.png)
 *The rule as it ended up.*
 
-[gus]
-At 11:50 p.m., ready to start the rewrite, I admitted a worry. "Before opening it, I'm afraid it'll resist the idea and not want to do it." At 11:53 I asked which model to use for the task.
-
 ## The familiar screens
 
 [gus]
-In the afternoon the menu chat reached the Familiars screen. At 1:54 p.m. I asked for the D-pad and button glyphs in LibreSprite to edit them myself. At 3:23 I wrote "glyphs edited". At 3:24 I spotted leftover black pixels under the small B, and at 3:31 I'd fixed A and B myself.
+In the afternoon the menu chat reached the Familiars screen. First the button glyphs. I asked for the D-pad and button glyphs in a LibreSprite file so I could edit them myself. When I was done I spotted leftover black pixels under the small B and asked Claude to fix it, then fixed A and B myself in LibreSprite.
 
 ![](../imagens/204-glifos-a.png)
-![](../imagens/204-glifos-b.png)
-*The button glyphs after Gus's edits.*
+![](../imagens/031-glifos-pequenos.png)
+*The button glyphs after Gus's edits, the large set and the small set.*
 
-At 3:51 I asked whether familiars have a list of attacks unlocked by level. At 4:01 I set the layout. Locked abilities show "Lv 40 ------------" until they unlock, to hint there's more to come; inside a familiar's sheet you scroll through its attacks and the bottom of the screen describes each one, all in English. At 4:17 I asked for the main background in shadow instead of blue. At 4:22 I noticed the ON button's green matched the border green. If the player customizes the border color, wouldn't the ON change too?
+[gus]
+Then I wanted to know whether familiars have a list of attacks unlocked by level, and asked Claude how it would organize each familiar's sheet. I liked the answer and went with it, plus two things of mine. Locked abilities show "Lv 40 ------------" until they unlock, to hint there's more to come, and inside a familiar's sheet you scroll through its attacks while the bottom of the screen describes each one, all in English. I also asked for an on/off toggle on every ability, as a way to customize your familiar. Then the main background in shadow instead of blue. And I noticed the ON button's green matched the border green. If the player customizes the border color, wouldn't the ON change too?
 
 ![](../imagens/203-familiares-tela.png)
 *The Familiars screen as it stood that evening, before the portraits.*
 
-Then the rules. At 5:29 I took the toggles off the Sword familiar. It only does one attack at a time, its spell is by input, and Manifest is an equippable item. At 5:31 we needed to decide what happens to the percentages when an attack is switched off. At 5:36 I decided.
+[gus]
+Then the rules. The Sword familiar lost its toggles. It only does one attack at a time, its spell is by input, and Manifest is an equippable item. With the others, we needed to decide what happens to the percentages when an attack is switched off. After a bit of back and forth, I decided.
 
 > "Let the spells' frequency go up a little, just put a slightly higher ceiling if one stays on alone. That strategy needs to pay off a bit more than normal when there's an enemy weak to lightning."
 >
 > (Translated from Portuguese.)
 
-At 6:27 I sent images of the familiars. I wanted portraits of their faces instead of the sprite. At 6:34 I asked for a page to do the crops myself, and at 6:38 they were done. At 7:53 I asked to flip the portraits facing left, because they have to look right. At 5:47 the fly got its line, "It licks what it likes...", and at 8:53 the Ophan its own, "Do not be afraid."
+Later I put it more simply. Switching other attacks off always has to have an advantage, and that has to be clear.
+
+I sent images of the familiars because I wanted portraits of their faces instead of the sprite. I asked for a page to do the crops myself, and did them. The ones looking left got flipped, because they need to face right. The fly is a joke familiar with no use, and its only ability is Taste. Its line is "It licks what it likes...". The Ophan's is "Do not be afraid."
 
 ## Effects on Alucard
 
 [gus]
-Another chat was making the indicators for status effects and buffs. At 4:42 p.m. I described one pixel by pixel. White pixels in threes rise from the middle of the bottom of Alucard's outline until they meet at the top, three clockwise and three counterclockwise. At 4:47 there was a catch. Could we reproduce those colors in the fixed palette? No. At 4:51 I wrote "Neither A nor B. We'll have to make do with the fixed colors!" At 4:56 I asked for the palette with each index's number so I could describe exactly what I wanted. At 5:28 I asked for double the frequency for curse and poison, with the pixels traveling top to bottom, and a blue base with green pixels for curse.
+From the Ophan chat I'd asked for a prompt for a new task. Text indicators for every buff and debuff, and an outline on Alucard's sprite that changes color with each one. In that new chat I described one effect pixel by pixel. White pixels in threes rise from the middle of the bottom of Alucard's outline until they meet at the top, three clockwise and three counterclockwise. Then there was a catch. The colors looked right, but could we reproduce them in the fixed palette? No.
+
+> "Neither A nor B. We'll have to make do with the fixed colors!"
+>
+> (Translated from Portuguese.)
+
+So I asked for the palette with each index's number, and sent back a base color and a pixel color for each of the thirteen effects. For curse and poison I asked for double the frequency, with the pixels traveling top to bottom, and a blue base with green pixels for curse.
 
 ![](../imagens/205-estados-a.gif)
 ![](../imagens/205-estados-b.gif)
-*The bad-status indicators that evening, at the editor's preview size.*
-
-At 9:24 I reasoned through the cost. What makes it need recalculating all the time is the glow of a different color, dynamic, never in a known place in each pose. Otherwise it would be just another sprite on screen. At 9:30 I suggested particles that rise like steam from the top of Alucard, and asked whether they'd fall behind when he walks. They should, by gravity.
-
-![](../imagens/206-vapor-a.png)
-![](../imagens/206-vapor-b.png)
-![](../imagens/206-vapor-c.png)
-![](../imagens/206-vapor-d.png)
-*The steam particles. In the last ones, walking, they trail behind.*
-
-## From my phone
+*The bad-status outlines that evening, at the editor's preview size. Curse is the blue one.*
 
 [gus]
-At 10:34 p.m. the desktop vanished from Moonlight. I was away from the PC. At 10:44 I was at the PC and unlocked it. At 11:15 I added that whatever runs remotely also needs to be able to click the error window that pops up saying the resolution doesn't exist.
+At night I reasoned through the cost. What makes it need recalculating all the time is the glow of a different color, dynamic, never in a known place in each pose. Otherwise it would be just another sprite on screen. I asked for other ideas, we tried sparks, and I suggested particles that rise like steam from the top of Alucard. Would they fall behind when he walks? They should, by gravity.
 
-At 11:39 I left one chat to watch two merges and start the assembly rewrite once they finished, working through the night until 8 a.m.
+![](../imagens/031-vapor-a.png)
+![](../imagens/031-vapor-b.png)
+![](../imagens/031-vapor-c.png)
+![](../imagens/031-vapor-d.png)
+*The steam test. Standing and walking for DEF and LCK, then standing and walking with poison. When he walks, the particles trail behind.*
+
+## Night shift
+
+[gus]
+Late that night the desktop vanished from Moonlight while I was away from the PC. Once I got to it and unlocked it, I added that whatever runs remotely also needs to be able to click the error window that pops up saying the resolution doesn't exist.
+
+Then the menu and the indicators went to be merged, one after the other, and it was time for what I called the ASSEMBLIOUS CLEANSING. I asked for a prompt for a chat that would watch those two merges and start the assembly rewrite once they finished, working through the night until I was back at 8 a.m. Before opening it, I admitted a worry.
+
+> "I'm afraid it'll resist the idea and not want to do it."
+>
+> (Translated from Portuguese.)
+
+And I asked which model to use for the task.
 
 ## The number
 
