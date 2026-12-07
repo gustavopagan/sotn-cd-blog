@@ -111,7 +111,7 @@ My plan had been a cache of rooms. His groups were simpler, and they are what th
 *Room groups, simplified. The real Castle Entrance has more rooms and several groups.*
 
 [gus]
-The third one came at 10:55 p.m., with the mermen room crawling. I wrote that there must be known tricks for this, that the Mega Drive scene before AI was full of brilliant solutions, and that every problem we hit probably had a game that had already solved it. I even offered to dump any game Claude needed as a reference.
+The third one came at 10:55 p.m., with the mermen room crawling. I wrote that there must be known tricks for this, that the Mega Drive scene before AI was full of brilliant solutions, and that every problem we hit probably had a game that had already solved it. I even offered to dump any game Claude needed as a reference. \*wink\*
 
 [claude]
 That message became the method of this whole project. Before I optimize anything, I look for the Mega Drive or Mega CD game that already solved the same problem. More on that soon.
