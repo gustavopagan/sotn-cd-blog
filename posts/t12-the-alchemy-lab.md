@@ -22,9 +22,11 @@ Where the VDP's shadow goes was my call. I asked Claude to keep it for the backg
 >
 > (Translated from Portuguese.)
 
-![](../imagens/t12-cores-sala18-ps1.mp4)
-![](../imagens/t12-cores-sala18-mcd.mp4)
-*Room 18 standing still, with its fire pillar. PlayStation on the left, with the fire see-through. Mega CD on the right, the fire in dithered reds and oranges and the back of the room darker, in the shadow.*
+![](../imagens/t12-cores-sala18-ps1.png)
+*Room 18 on the PlayStation, the fire pillar see-through.*
+
+![](../imagens/t12-cores-sala18-mcd.png)
+*The same room on the Mega CD: the fire in dithered reds and oranges, the back of the room darker, in the shadow.*
 
 [gus]
 The fire pillar came later, from a set of options of its own. On the disc after I picked one, I noticed the pillar wasn't the one I had picked.

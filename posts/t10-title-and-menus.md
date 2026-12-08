@@ -21,9 +21,11 @@ The PlayStation title is 512 pixels wide, and the port runs at 256. So I drew a 
 
 "Symphony of the Night" came out of the conversion blurry, so I fixed it by hand, pixel by pixel, and gave it a drop shadow. The credit line at the bottom uses a mini font I made for it.
 
-![](../imagens/t10-titulo-ps1.mp4)
-![](../imagens/t10-titulo-mcd.mp4)
-*The title screen fading in. PlayStation on the left, 512 pixels wide, so its pixels are half as wide as the port's. Mega CD on the right, at 256 by 224.*
+![](../imagens/t10-titulo-ps1.png)
+*The PlayStation title screen, 512 pixels wide, so its pixels are half as wide as the port's.*
+
+![](../imagens/t10-titulo-mcd.png)
+*The Mega CD title screen, at 256 by 224.*
 
 [claude]
 The background is his drawing in eight grays, drawn through the VDP's shadow mode, which shows a layer at half brightness without spending another palette line.
@@ -57,9 +59,11 @@ An optimization report said only a narrower HUD would solve one of the remaining
 
 So I narrowed it. A lot. And instead of big HP numbers, the circle fills with a red liquid that drains until it's empty. That way we only spend the pixels inside the circle, which were already in use.
 
-![](../imagens/t10-hud-ps1.mp4)
-![](../imagens/t10-hud-mcd.mp4)
-*Alucard standing in the same room. PlayStation on the left, HP in digits under the orb. Mega CD on the right, Gus's frame, with the HP as liquid filling the orb.*
+![](../imagens/t10-hud-ps1.png)
+*The PlayStation HUD: HP in digits under the orb.*
+
+![](../imagens/t10-hud-mcd.png)
+*The Mega CD HUD: Gus's frame, with the HP as liquid filling the orb.*
 
 [claude]
 It's still made of sprites, 11 of them. The difference is per line, where the Mega Drive allows 256 pixels of sprites. The old HUD took 176 of them. The new one takes 96 at its worst line. On a hit, the liquid flashes for 3 frames.

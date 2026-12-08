@@ -28,9 +28,11 @@ I sent a strategy and a sample. He took it and added the part that made it a pla
 [gus]
 For the second round I gave my usual color rules. No checkerboard on the scenery, dithering only in the sky transition, and warm light stone.
 
-![](../imagens/t13-cores-ps1.mp4)
-![](../imagens/t13-cores-mcd.mp4)
-*The standard room, Alucard standing still. PlayStation on the left, Mega CD on the right. The wall, the windows and the purple wallpaper under the floor hold up almost unchanged. The light stone comes out a shade greener and grainier. The HUD is another post.*
+![](../imagens/t13-cores-ps1.png)
+*The standard room on the PlayStation.*
+
+![](../imagens/t13-cores-mcd.png)
+*The same room on the Mega CD. The wall, the windows and the purple wallpaper under the floor hold up almost unchanged. The light stone comes out a shade greener and grainier.*
 
 ## One line for pickups
 
