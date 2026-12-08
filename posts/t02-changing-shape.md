@@ -43,7 +43,7 @@ The PlayStation draws the mist as a see-through cloud around a 16-point outline.
 
 ![](../imagens/t02-transicao-nevoa-ps1.mp4)
 ![](../imagens/t02-transicao-nevoa-mcd.mp4)
-*Alucard becomes mist and comes back, standing still. PlayStation on the left, a translucent cloud. Mega CD on the right, a solid cloud with dithered edges, with a short blank between Alucard's white and the mist. Both are gold because the test disc has the Gas Cloud.*
+*Alucard becomes mist and comes back, standing still. PlayStation on the left, a translucent cloud. Mega CD on the right, a solid cloud with dithered edges. Both are gold because the test disc has the Gas Cloud.*
 
 [gus]
 Once it was working I asked to see the mist without the 30 Hz blink, always visible.
@@ -76,6 +76,8 @@ I asked if that was needed.
 [claude]
 It wasn't needed. The decompiled code confirmed that only the torso, the hip and the strap rotate. With the legs, head and tail as plain sprites, the wolf's worst line has 5 sprites and 120 pixels, inside the player's share of 5 and 136. He asked one question and took out half of my design.
 
-[[Gus, captura pendente: lobo na rampa (PS1 x Mega CD, subindo e descendo uma escada, inteiro e a um quarto da velocidade)]]
+![](../imagens/t02-lobo-rampa-ps1.mp4)
+![](../imagens/t02-lobo-rampa-mcd.mp4)
+*The wolf runs down two flights of stairs and back up the second, with the camera following. PlayStation on the left, the blue wolf. Mega CD on the right, the torso tilting with the slope and the legs on the steps.*
 
 *How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The videos are captures of the port's current version and of the PlayStation original at the same spot, PlayStation first. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps \*forgetting\* to mention.*

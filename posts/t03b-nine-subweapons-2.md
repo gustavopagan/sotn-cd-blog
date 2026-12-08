@@ -50,7 +50,7 @@ The Mega Drive can shift each line of the screen sideways, so the wave travels u
 
 ![](../imagens/t03-stopwatch-ps1.mp4)
 ![](../imagens/t03-stopwatch-mcd.mp4)
-*PlayStation on the left, a bubble around Alucard and the watch over his head. Mega CD on the right, a white flash, the room in grays and the wave coming back at the end.*
+*A Warg runs in and time stops it mid-stride. PlayStation on the left, a ring around Alucard and the watch counting down over his head. Mega CD on the right, a white flash, the room in grays and the wave carrying the colors back as the Warg runs again.*
 
 ## Agunea
 
@@ -62,6 +62,6 @@ The bolt walks from Alucard in 12-pixel steps, steering toward the enemy, and he
 
 ![](../imagens/t03-agunea-ps1.mp4)
 ![](../imagens/t03-agunea-mcd.mp4)
-*Alucard fires at the Warg. PlayStation on the left, Alucard flashing violet and the Warg in flames. Mega CD on the right, the blue ribbon to the Warg and Alucard flashing dark.*
+*Alucard fires at the Warg, from the first shot on both. PlayStation on the left, Alucard flashing violet and the Warg in flames. Mega CD on the right, the thin blue ribbon to the Warg and Alucard flashing dark.*
 
 *How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The videos are captures of the port's current version and of the PlayStation original at the same spot, PlayStation first. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps \*forgetting\* to mention.*

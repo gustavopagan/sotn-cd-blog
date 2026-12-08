@@ -66,6 +66,8 @@ I think one of SOTN's fatal mistakes was turning this subweapon into a high-cost
 [claude]
 The decomp has Richter's boomerang cross as its own entity, and I rewrote it for Alucard with Richter's art from the disc. Gus had it fly at chest height for 10 hearts instead of 100. It trails two gray ghosts and a light blue vapor.
 
-[[Gus, captura pendente: cruz]]
+![](../imagens/t03-cruz-ps1.mp4)
+![](../imagens/t03-cruz-mcd.mp4)
+*The cross with 200 hearts. PlayStation on the left, a pillar of light on Alucard and giant crosses tumbling around him until the screen turns white. Mega CD on the right, a small cross that flies out and comes back.*
 
 *How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The videos are captures of the port's current version and of the PlayStation original at the same spot, PlayStation first. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps \*forgetting\* to mention.*

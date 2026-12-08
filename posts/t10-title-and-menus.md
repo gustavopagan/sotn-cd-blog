@@ -41,7 +41,7 @@ Then I drew the screens myself, over the darkened title background, with the gre
 
 ![](../imagens/t10-menu-de-pausa-ps1.mp4)
 ![](../imagens/t10-menu-de-pausa-mcd.mp4)
-*Start pressed in the same room. PlayStation on the left. Its menu is wider than the frame, so this capture cuts off its right side. Mega CD on the right, Gus's layout.*
+*Start pressed in the same room. PlayStation on the left: its menu runs in a wider video mode, so the whole screen is scaled down to fit, with black bars above and below. Mega CD on the right, Gus's layout.*
 
 [claude]
 The old menu composed every screen at run time, text included. The native one is built from tiles prepared during the build, so a cursor step only rewrites a few cells. With a list scrolling, the old one took about 10 frames to settle. A cursor step now lands in 2, sometimes 3 when the music is busy.

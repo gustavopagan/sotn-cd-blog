@@ -54,7 +54,9 @@ When Alucard walks into the first room of the castle, the door swings shut behin
 >
 > (Translated from Portuguese.)
 
-[[Gus, captura pendente: porta fechando]]
+![](../imagens/t06-porta-ps1.mp4)
+![](../imagens/t06-porta-mcd.mp4)
+*Alucard is pushed into the first room and the door turns shut behind him. PlayStation on the left, the 3D door. Mega CD on the right, the door turning in dithered steps, in the rain.*
 
 [claude]
 On the PlayStation the door is a box turned by the 3D chip over 56 frames, with light on each face. The port does the same math during the build and keeps six of those pictures. They don't fit with the room, so they come from the CD when Alucard arrives, and the door turns in steps of about nine frames. The room has no grays, so the pictures are dithered. He picked Floyd-Steinberg, which overflowed the room's memory by about 720 bytes. An ordered pattern fit.
