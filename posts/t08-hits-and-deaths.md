@@ -28,7 +28,7 @@ Done raw, the trick made the warg vanish into the darker lines of our rooms. So 
 
 ![](../imagens/t08-pisca-golpe-critico-ps1.mp4)
 ![](../imagens/t08-pisca-golpe-critico-mcd.mp4)
-*The same blow as a critical hit. PlayStation on the left, CRITICAL!! over the warg and the same red and black flash. Mega CD on the right, with a rainbow step added to the cycle.*
+*The same blow as a critical hit, several times over. PlayStation on the left, CRITICAL!! over the warg, bursts of fire and the red flash. Mega CD on the right, the number over the warg and the red flash with a rainbow step added to the cycle.*
 
 [gus]
 The critical needed to be more rainbow. On the PlayStation the critical palette goes through vibrant rainbow colors, and in the first version I felt there was too little difference between a normal hit and a critical one.

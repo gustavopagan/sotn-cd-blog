@@ -83,6 +83,10 @@ When Alucard hits an enemy, the original shows its name in a framed, semi-transp
 ![](../imagens/t10-caixa-inimigo-mcd.mp4)
 *Alucard hits the warg and its name comes up at the bottom right. PlayStation on the left, semi-transparent green. Mega CD on the right, Gus's frame over a checkerboard of green and see-through pixels.*
 
+![](../imagens/t10-caixa-inimigo-zoom-ps1.mp4)
+![](../imagens/t10-caixa-inimigo-zoom-mcd.mp4)
+*The same box up close. PlayStation on the left, the explosions showing through the green. Mega CD on the right, the scenery showing through the holes of the checkerboard.*
+
 [claude]
 On the Mega Drive, color 0 in a sprite is see-through. The box is a checkerboard of color and color 0, and its two phases swap every frame. At 60 Hz the eye blends them into a tinted see-through box. In a video that drops frames it looks like it's beating, which is the one place the trick shows.
 

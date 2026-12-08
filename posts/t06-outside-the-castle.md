@@ -69,7 +69,7 @@ The snow is a whole background plane of repeated tiles, drawn in front of the sc
 
 ![](../imagens/t06-chuva-ps1.mp4)
 ![](../imagens/t06-chuva-mcd.mp4)
-*The first outdoor room of the Castle Entrance, PlayStation on the left, Mega CD on the right. It doesn't rain here on the PlayStation. On the Mega CD Alucard stands in the rain with small white splashes on his head and shoulders, then walks to the right.*
+*Alucard standing on the ground of the first room of the Castle Entrance while the warg walks back and forth around him. PlayStation on the left, where it doesn't rain. The rain exists only on the Mega CD, on the right, falling in front of everything, Alucard and the warg included.*
 
 [claude]
 The cheapest effect in this post came from a 1995 game he was playing to find something else.

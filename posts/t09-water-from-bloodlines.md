@@ -31,7 +31,7 @@ For a while the water also froze the game for almost six frames every time it ca
 
 ![](../imagens/t09-mermen-ps1.mp4)
 ![](../imagens/t09-mermen-mcd.mp4)
-*Alucard standing on the bridge while the mermen jump. PlayStation on the left, where you can see them swimming under the blue water before they leap. Mega CD on the right, where the water mirrors the bridge and every merman upside down, and Alucard has no reflection.*
+*Alucard standing still on the bridge while the mermen jump around him. PlayStation on the left, where you can see them swimming under the blue water before they leap. Mega CD on the right, where the water mirrors the bridge and every merman upside down, and Alucard has no reflection.*
 
 [claude]
 It isn't free. In that room the reflection takes 14 to 17% of the drawing processor's frame, for something the PlayStation doesn't have at all.

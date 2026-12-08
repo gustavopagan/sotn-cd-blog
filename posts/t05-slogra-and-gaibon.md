@@ -34,7 +34,7 @@ Gaibon now spends at most 28 frames in an old pose. It was 344.
 
 ![](../imagens/t05-luta-gaibon-voando-ps1.mp4)
 ![](../imagens/t05-luta-gaibon-voando-mcd.mp4)
-*The start of the fight, Gaibon flying and landing while Slogra attacks with his spear. PlayStation on the left, Mega CD on the right, with the same input on both. The bosses pick their attacks at random, so the two fights drift apart after the first seconds.*
+*The start of the fight, Gaibon swooping down from above and flying off while Slogra thrusts his spear and fires from it. PlayStation on the left, Mega CD on the right, with the same input on both. The bosses pick their attacks at random, so later in the fight the two drift apart.*
 
 ## Red Gaibon
 
@@ -53,7 +53,7 @@ There wasn't. Those three colors were Slogra's. The room uses the VDP's shadow m
 
 ![](../imagens/t05-gaibon-vermelho-ps1.mp4)
 ![](../imagens/t05-gaibon-vermelho-mcd.mp4)
-*Gaibon turning red. PlayStation on the left. Mega CD on the right, purple to magenta to red, about 20 frames earlier.*
+*Gaibon turning red. PlayStation on the left, on Slogra's right, purple to red, then taking off. Mega CD on the right, where the fight took another path and he is on the other side, purple to red in steps, then a volley of fireballs before he takes off.*
 
 ## Fireballs
 
@@ -69,7 +69,7 @@ The fire is now a ramp from red to white, borrowed from Alucard's palette line. 
 
 ![](../imagens/t05-bolas-de-fogo-grandes-ps1.mp4)
 ![](../imagens/t05-bolas-de-fogo-grandes-mcd.mp4)
-*Red Gaibon firing the volley of big fireballs along the floor. PlayStation on the left, a pink trail behind each ball. Mega CD on the right, fire from red to yellow, the trail blinking.*
+*Red Gaibon, low behind Slogra, firing volleys of big fireballs at Alucard. PlayStation on the left, a pink trail behind each ball. Mega CD on the right, fire from red to yellow, the trail blinking.*
 
 ## Life Max Up
 
@@ -98,6 +98,6 @@ His double speed fixed a mistake of mine before I found it. My simulation of the
 
 ![](../imagens/t05-life-max-up-ps1.mp4)
 ![](../imagens/t05-life-max-up-mcd.mp4)
-*Both bosses killed, then the Life Max Up falling on Alucard. PlayStation on the left, blue streaks spiraling in, the flash and the vessel. Mega CD on the right, the four stars, the flash and the vessel, about a second later, while the sound loads from the CD.*
+*Both bosses killed, then the Life Max Up falling on Alucard. PlayStation on the left, blue streaks spiraling in, the flash, the words and Alucard glowing in rainbow colors. Mega CD on the right, the four stars spiraling in, the flash, the vessel and the words gathering and scattering letter by letter.*
 
 *How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The videos are captures of the port's current version and of the PlayStation original at the same spot, PlayStation first. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps \*forgetting\* to mention.*
