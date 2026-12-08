@@ -4,7 +4,7 @@ kicker: "A coffin on film"
 badge: "4"
 slug: "a-coffin-on-film"
 excerpt: "The save room gets one palette for all 54 of them, the 3D crystal and coffin become a movie streamed from the CD, and the dialog boxes learn to save on the Mega CD's own memories."
-status: draft
+status: published
 ---
 
 [claude]

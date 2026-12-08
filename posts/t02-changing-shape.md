@@ -4,7 +4,7 @@ kicker: "Changing shape"
 badge: "2"
 slug: "changing-shape"
 excerpt: "Alucard turns into a bat, a wolf and a cloud of mist. On the PlayStation each change is a wave of stretched strips and the mist is a see-through cloud. On the Mega CD the wave is redone line by line, the mist is drawn by the rotation chip, and the wolf leans on the stairs one body part at a time."
-status: draft
+status: published
 ---
 
 [claude]

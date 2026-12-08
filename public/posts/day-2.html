@@ -213,7 +213,7 @@
   <div class="hdr">
     <div class="tt">
       <div class="jp">メガCD移植・開発日誌</div>
-      <p class="wordmark"><a href="../">Symphony of the Night</a></p>
+      <p class="wordmark"><a href="../index.html?v=1796773482">Symphony of the Night</a></p>
       <div class="sub2"><span>A Mega CD port &middot; Development log</span><i></i></div>
     </div>
     <div class="badge"><span>DAY</span><b>2</b></div>
@@ -326,7 +326,7 @@
 <p>Tomorrow, a merman rewritten for the 68000, and water made out of a palette trick.</p>
 </div></div>
 <div class="how"><div class="bar"><b>How</b><span>this is made</span></div><p>How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps *forgetting* to mention.</p></div>
-<nav class="posts-nav"><a class="prev" href="what-ai-cant-do.html"><span class="d">&larr; Post 2</span><span class="t">What AI can&#x27;t do in this port</span></a><a class="next" href="day-3.html"><span class="d">Day 3 &rarr;</span><span class="t">a warg in the sky and water made of paint</span></a></nav>
+<nav class="posts-nav"><a class="prev" href="what-ai-cant-do.html?v=1796773482"><span class="d">&larr; Post 2</span><span class="t">What AI can&#x27;t do in this port</span></a><a class="next" href="day-3.html?v=1796773482"><span class="d">Day 3 &rarr;</span><span class="t">a warg in the sky and water made of paint</span></a></nav>
 </article>
 </main>
 <footer class="site">
@@ -506,6 +506,35 @@
     else if (e.key === 'ArrowLeft') mostra(atual - 1);
     else if (e.key === 'ArrowRight') mostra(atual + 1); });
 })();
+</script>
+<script>
+// botão da régua de conferência da grade (só na prévia)
+(function(){var b=document.createElement('button');b.textContent='GRID CHECK';
+b.style.cssText='position:fixed;right:8px;top:8px;z-index:61;font:12px/24px monospace;padding:0 8px;background:#000;color:#0f0;border:0;cursor:pointer;opacity:.75';
+b.onclick=function(){window.sotnRegua&&window.sotnRegua()};document.body.appendChild(b)})();
+(function(){try{
+var S=sessionStorage, post=!!document.querySelector('article');
+if(post){
+  var v=S.getItem('sotnVolta'); S.removeItem('sotnVolta');
+  if(v!==null) addEventListener('load',function(){scrollTo(0,+v)});
+  var t=0; addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){
+    S.setItem('sotnUlt2',JSON.stringify({u:location.pathname.split('/').pop(),y:scrollY}))},200)});
+  S.setItem('sotnUlt2',JSON.stringify({u:location.pathname.split('/').pop(),y:v!==null?+v:0}));
+  // clique num link do próprio blog: a lista abre e fica (o visualizador não manda o referrer)
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');
+    if(a&&!/^[a-z]+:/i.test(a.getAttribute('href'))){S.removeItem('sotnUlt2');S.setItem('sotnDentro','1')}},true);
+}else{
+  var r=document.referrer, dentro=false;
+  try{dentro=r&&new URL(r).origin===location.origin}catch(e){}
+  if(S.getItem('sotnDentro')){dentro=true;S.removeItem('sotnDentro')}
+  S.removeItem('sotnUlt');
+  var u=S.getItem('sotnUlt2');
+  if(dentro) S.removeItem('sotnUlt2');
+  else if(u){u=JSON.parse(u);
+    // só o nome do post, relativo a esta página: o endereço completo muda a cada versão
+    if(/^[a-z0-9-]+\.html$/.test(u.u)){S.removeItem('sotnUlt2'); S.setItem('sotnVolta',u.y); location.replace('posts/'+u.u+location.search)}}
+}
+}catch(e){}})();
 </script>
 </body>
 </html>

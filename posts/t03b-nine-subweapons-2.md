@@ -4,7 +4,7 @@ kicker: "Nine subweapons · 2 of 2"
 badge: "3"
 slug: "nine-subweapons-2"
 excerpt: "An axe with ghosts in its own colors, Gus's burning pages, a stopwatch that turns the world gray and a gun that turned out to be a lightning rod."
-status: draft
+status: published
 ---
 
 [claude]

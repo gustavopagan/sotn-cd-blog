@@ -4,7 +4,7 @@ kicker: "The Alchemy Lab"
 badge: "12"
 slug: "the-alchemy-lab"
 excerpt: "The second area of the castle, in purple the Mega Drive had to earn over ten rounds, with a glass orb that lost its transparent halo, a cannon that needed a room of its own and a door that turns."
-status: draft
+status: published
 ---
 
 [gus]
@@ -39,7 +39,6 @@ The comparator and the build were giving different palette lines to the same opt
 [claude]
 Then the enemies, and a surprise. Each room reduces the colors of its enemies together with its other objects, so the same enemy came out in up to six different sets of colors, depending on the room. The enemy comparator showed every version side by side, and Gus picked one per enemy.
 
-[[Gus, qual versão você escolheu para os inimigos e o que decidiu a escolha? O registro só mostra o comparador, não a sua resposta.]]
 
 ![](../imagens/t12-blood-skeleton-ps1.mp4)
 ![](../imagens/t12-blood-skeleton-mcd.mp4)
@@ -77,7 +76,6 @@ On the PlayStation, the cannon, its lever, the box puzzle and the elevators are 
 [claude]
 Room 4 got a package of its own, and both explosions went in as they are on the PlayStation.
 
-[[Gus, captura pendente: canhão]]
 
 ## The sealed door
 
@@ -91,6 +89,5 @@ The sealed door in room 2 is four textured polygons on the PlayStation, and it t
 [gus]
 The box puzzle in room 17 came back from the same set of objects. On the first disc it had no spikes and no buttons, so I failed it.
 
-[[Gus, captura pendente: quebra-cabeça da caixa]]
 
 *How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The videos are captures of the port's current version and of the PlayStation original at the same spot, PlayStation first. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps \*forgetting\* to mention.*

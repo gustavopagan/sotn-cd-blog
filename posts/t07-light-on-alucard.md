@@ -4,7 +4,7 @@ kicker: "Light on Alucard"
 badge: "7"
 slug: "light-on-alucard"
 excerpt: "Everything that comes off Alucard's body. The PlayStation draws it with transparency and scaling, the Mega Drive has neither, so the trail, the dust, the MP outline and the status steam all had to become dots and grays."
-status: draft
+status: published
 ---
 
 [claude]
@@ -77,7 +77,6 @@ I first asked for an outline that changes color with each buff and debuff. The c
 ![](../imagens/t07-vapor-veneno-mcd.mp4)
 *Mega CD, poisoned. Green squares and dark blue pixels drift down around his body.*
 
-[[Gus, captura pendente: vapores no PS1]]
 
 [claude]
 Each status gets two colors from the fixed palette, his rule. The base color goes on the bigger particles and the second color on the single pixels. The DEF bonus rises and poison falls. Once born, the particles don't follow him, so when he walks they stay behind, as he guessed.

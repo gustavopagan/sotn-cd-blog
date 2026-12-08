@@ -4,7 +4,7 @@ kicker: "Nine subweapons · 1 of 2"
 badge: "3"
 slug: "nine-subweapons"
 excerpt: "A dagger with a trail, a flame with vapor, salt that evaporates, a stone that draws its own path and the classic cross back in Alucard's hands. PlayStation against Mega CD, one subweapon at a time."
-status: draft
+status: published
 ---
 
 [claude]

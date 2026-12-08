@@ -4,7 +4,7 @@ kicker: "Hits and deaths"
 badge: "8"
 slug: "hits-and-deaths"
 excerpt: "What happens when Alucard's sword lands. The warg changes color without touching any other color on screen, a spark marks the spot, and the dying warg raises its head instead of blinking out."
-status: draft
+status: published
 ---
 
 [claude]

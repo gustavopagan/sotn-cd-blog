@@ -4,7 +4,7 @@ kicker: "Outside the castle"
 badge: "6"
 slug: "outside-the-castle"
 excerpt: "The prologue's run and the first room in the rain. Crowns retouched by hand, a drawbridge that waves instead of turning, a 3D door turned into pictures, and rain borrowed from Vectorman."
-status: draft
+status: published
 ---
 
 [claude]

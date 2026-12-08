@@ -4,7 +4,7 @@ kicker: "Slogra and Gaibon"
 badge: "5"
 slug: "slogra-and-gaibon"
 excerpt: "The Alchemy Laboratory's two bosses. Gaibon gets enough video memory to stop freezing in one pose, turns red by rewriting two colors in the hardware, throws fire in the colors of a dying bat, and leaves behind a Life Max Up made of hand-drawn stars."
-status: draft
+status: published
 ---
 
 [gus]

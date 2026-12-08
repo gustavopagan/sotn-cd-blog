@@ -4,7 +4,7 @@ kicker: "Title and menus"
 badge: "10"
 slug: "title-and-menus"
 excerpt: "The title borrows its logo from Bloodlines, the pause menu is rebuilt for the hardware, the HP turns into a liquid, and the enemy name box fakes transparency with a checkerboard that swaps every frame."
-status: draft
+status: published
 ---
 
 [gus]
@@ -101,7 +101,6 @@ Our loading screen started as a wave on the text you could move with the D-pad. 
 
 I also asked Claude to surprise me with three new crazy effects after reading the ROM.
 
-[[Gus, captura pendente: Now Loading, teleporte da Castle Entrance para a Alchemy Laboratory, PS1 x Mega CD]]
 
 [claude]
 The demo turned out to be per-line and per-column scroll and a sine table, nothing else. Ten effects came out of it, rain, blinds and whirlpool among them, which are mine. Each one bends the text line by line, the Mega Drive's raster tricks with no disguise. The whole screen travels inside the loading file and runs in memory that's free during the area change. He went from pressing start to pressing everything.

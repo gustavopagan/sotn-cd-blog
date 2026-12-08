@@ -4,7 +4,7 @@ kicker: "Meeting Death"
 badge: "1"
 slug: "meeting-death"
 excerpt: "The scene where Death takes Alucard's equipment, in four pieces the PlayStation draws with polygons and the Mega CD had to rebuild its own way. A rotating sky, a column of light, speech balloons and a spinning scythe."
-status: draft
+status: published
 ---
 
 [claude]

@@ -4,7 +4,7 @@ kicker: "Water from Bloodlines"
 badge: "9"
 slug: "water-from-bloodlines"
 excerpt: "The mermen room trades the PlayStation's see-through water for a reflection borrowed from Castlevania Bloodlines, and its stone walls get their dark tones from the VDP's shadow mode."
-status: draft
+status: published
 ---
 
 [gus]
