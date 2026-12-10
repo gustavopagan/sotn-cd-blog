@@ -51,6 +51,12 @@ Later, in the tests, the money bags still didn't match my drawing, and in one ro
 
 I redid the bags by hand, with a neutral gradient. 000, 222, 444, 686, 8AA, EEE. It's exactly that gradient that makes Alucard's sprite acceptable.
 
+![](../imagens/t13-itens-ps1.png)
+*Pickups on the PlayStation: a small heart, a big heart, a money bag and a Potion.*
+
+![](../imagens/t13-itens-mcd.png)
+*The same pickups on the Mega CD, in the protected colors. The Potion comes out as a bigger blue icon.*
+
 
 [claude]
 Twelve shared colors for everything was too few, and he asked for one or two more. The cape gave them. It used four slots of Alucard's line, and he decided its shades could be dithered from the fixed colors, so only the lining still changes with the cape you wear. He picked the two new colors himself in a comparator. Twelve became fourteen, shared by the common items, the weapons and the HUD.

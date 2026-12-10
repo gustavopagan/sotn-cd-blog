@@ -50,7 +50,7 @@ The Mega Drive can shift each line of the screen sideways, so the wave travels u
 
 ![](../imagens/t03-stopwatch-ps1.mp4)
 ![](../imagens/t03-stopwatch-mcd.mp4)
-*Time stopped on a Warg again and again, which only gets a few steps in between. PlayStation on the left, a ring around Alucard and the watch counting down over his head. Mega CD on the right, the room in grays, a white flash and the wave carrying the colors back as the Warg moves again.*
+*Time stopped on a Warg again and again, which only gets a few steps in between. PlayStation on the left, a ring around Alucard and the watch counting down over his head. Mega CD on the right, the same watch over his head the whole time, the room in grays, a white flash and the wave carrying the colors back as the Warg moves again.*
 
 ## Agunea
 

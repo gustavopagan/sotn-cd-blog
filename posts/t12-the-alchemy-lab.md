@@ -76,6 +76,10 @@ On the PlayStation, the cannon, its lever, the box puzzle and the elevators are 
 [claude]
 Room 4 got a package of its own, and both explosions went in as they are on the PlayStation.
 
+![](../imagens/t12-canhao-ps1.mp4)
+![](../imagens/t12-canhao-mcd.mp4)
+*Alucard hits the lever, the cannon fires and the wall on the left blows apart. PlayStation on the left, Mega CD on the right.*
+
 
 ## The sealed door
 
@@ -88,6 +92,10 @@ The sealed door in room 2 is four textured polygons on the PlayStation, and it t
 
 [gus]
 The box puzzle in room 17 came back from the same set of objects. On the first disc it had no spikes and no buttons, so I failed it.
+
+![](../imagens/t12-caixa-ps1.mp4)
+![](../imagens/t12-caixa-mcd.mp4)
+*The whole puzzle: a button lowers a spike, Alucard pushes the box over it, and the spike comes back up lifting the box. PlayStation on the left, Mega CD on the right.*
 
 
 *How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The videos are captures of the port's current version and of the PlayStation original at the same spot, PlayStation first. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps \*forgetting\* to mention.*

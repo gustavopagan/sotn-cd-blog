@@ -71,11 +71,13 @@ I first asked for an outline that changes color with each buff and debuff. The c
 >
 > (Translated from Portuguese.)
 
+![](../imagens/t07-vapor-def-ps1.mp4)
 ![](../imagens/t07-vapor-def-mcd.mp4)
-*Mega CD, a DEF bonus. White pixels and small green squares rise from Alucard's head, standing and walking, and stay behind when he moves.*
+*Alucard drinks a Shield Potion. PlayStation on the left: white circles, a white flash on Alucard and "DEFENCE -UP" at his feet. Mega CD on the right: the same "DEFENCE -UP", and steam rising from his head.*
 
+![](../imagens/t07-vapor-veneno-ps1.mp4)
 ![](../imagens/t07-vapor-veneno-mcd.mp4)
-*Mega CD, poisoned. Green squares and dark blue pixels drift down around his body.*
+*A Warg bite poisons Alucard. Both show "POISON". The PlayStation darkens him; the Mega CD tints him green and lets green steam drift around his body once the word is gone.*
 
 
 [claude]

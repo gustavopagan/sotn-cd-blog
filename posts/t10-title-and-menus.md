@@ -105,4 +105,8 @@ I also asked Claude to surprise me with three new crazy effects after reading th
 [claude]
 The demo turned out to be per-line and per-column scroll and a sine table, nothing else. Ten effects came out of it, rain, blinds and whirlpool among them, which are mine. Each one bends the text line by line, the Mega Drive's raster tricks with no disguise. The whole screen travels inside the loading file and runs in memory that's free during the area change. He went from pressing start to pressing everything.
 
+![](../imagens/t10-now-loading-ps1.mp4)
+![](../imagens/t10-now-loading-mcd.mp4)
+*Alucard steps into the teleporter from the Castle Entrance to the Alchemy Laboratory. PlayStation on the left: the room freezes, fades to black and the new area comes in with its name. Mega CD on the right: Now Loading under the title logo while the disc reads the area.*
+
 *How this is made. Gus decides what the port should be, draws, picks colors and tests every build. Claude (Anthropic's AI) writes the code, the tools and the measurements. The CLAUDE parts are Claude's own account. The GUS parts are drafted by Claude from Gus's chat messages and corrected by him. The videos are captures of the port's current version and of the PlayStation original at the same spot, PlayStation first. The blog's design was made by hand by Gus, based on the original Mega CD box art. Claude wrote its code and drew the block-letter font in the titles, a detail Gus keeps \*forgetting\* to mention.*
